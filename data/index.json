@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "每日趋势看板 · 数据索引",
-  "generated": "2026-11-30",
-  "ai_range": "2026-10-18 至 2026-11-28（41期）",
+  "generated": "2026-11-29",
+  "ai_range": "2026-10-18 至 2026-11-29（42期）",
   "fund_range": "2026-09-26 至 2026-11-27（62期）",
   "rows": 66,
   "note": "本文件只含摘要（一句话主线、新词标题、信号文字、沪深300涨跌幅），不含全文。全文在 archive/ai/ 和 archive/fund/ 里按天分开存，看板点哪天才加载哪天。",
@@ -1814,6 +1814,20 @@
      "15 分钟四步"
     ],
     "items": 3
+   },
+   "ai": {
+    "main": "今天是**\"管住 agent\"的一周收官**：黄仁勋辞职 11 天后官复原职；MCP 两周岁这天，Skills over MCP 进公测、Claude Ship 开始替团队审 PR 批 PR；ChatGPT 的 Chat 与 Work 合并成一个用量表，12 月起 Codex 也并进来；明天 12 月 1 日，Gemini 4 的 API 价翻倍——今晚是最后一天旧价。",
+    "terms": [
+     "黄仁勋官复原职：辞职 11 天，董事会全票请回",
+     "MCP 两周岁：Skills over MCP 进公测，技能由服务器直接发",
+     "Claude Ship：agent 开始替团队审 PR、修 PR、批 PR",
+     "ChatGPT 的 Chat 与 Work 合并成一个用量表，12 月起 Codex 也并进来",
+     "明天 12 月 1 日：Gemini 4 Argon / Carbon 的 API 价翻倍",
+     "国产三模型同日登场：GLM-5.4 只卖订阅、Ling-3.2-air MIT 开源",
+     "跟进：Grok 4.8 与 Opus 5.6 都还没发布",
+     "HKUDS/CLI-Anything：让任何软件变成 agent 原生"
+    ],
+    "items": 8
    }
   },
   {
