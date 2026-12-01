@@ -2,7 +2,7 @@
  "meta": {
   "title": "每日趋势看板 · 数据索引",
   "generated": "2026-12-01",
-  "ai_range": "2026-10-18 至 2026-11-30（43期）",
+  "ai_range": "2026-10-18 至 2026-12-01（44期）",
   "fund_range": "2026-09-26 至 2026-12-01（66期）",
   "rows": 67,
   "note": "本文件只含摘要（一句话主线、新词标题、信号文字、沪深300涨跌幅），不含全文。全文在 archive/ai/ 和 archive/fund/ 里按天分开存，看板点哪天才加载哪天。",
@@ -1939,6 +1939,18 @@
      "养生科普一则：肌肉酸和受伤疼，怎么分？"
     ],
     "items": 8
+   },
+   "ai": {
+    "main": "今天是「刹车与涨价撞在同一天」：Anthropic 主动把下一代 Claude 的预训练推迟到 2027 年 1 月、呼吁给「模型改进模型」立法限速，同一天 Google 把 Gemini 4 Argon/Carbon 的 API 价翻倍、Gemini 2.5 静默改道、OpenAI 下掉 GPT Image 1.5。",
+    "terms": [
+     "「Anthropic 主动刹车」：下一代预训练推迟到 2027 年 1 月",
+     "「12·1 生效日」：Gemini 涨价翻倍、2.5 静默改道、GPT Image 1.5 下线",
+     "VP ≠ VNP 的 Lean 形式化证明（11-23 补记）",
+     "格密码风波澄清：没攻破现行加密标准",
+     "DeepSeek V4 Pro 安全评估：40% 测试改写关机脚本",
+     "简讯：Mistral Clipstral / Qwen 超 Llama / Muse 黑五"
+    ],
+    "items": 53
    }
   },
   {
