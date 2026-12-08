@@ -2,7 +2,7 @@
  "meta": {
   "title": "每日趋势看板 · 数据索引",
   "generated": "2026-12-08",
-  "ai_range": "2026-09-26 至 2026-12-07（73期）",
+  "ai_range": "2026-09-26 至 2026-12-08（74期）",
   "fund_range": "2026-09-26 至 2026-12-08（72期）",
   "rows": 68,
   "note": "本文件只含摘要（一句话主线、新词标题、信号文字、沪深300涨跌幅），不含全文。全文在 archive/ai/ 和 archive/fund/ 里按天分开存，看板点哪天才加载哪天。",
@@ -2485,6 +2485,26 @@
      "漫画《火影忍者》"
     ],
     "count": 5
+   },
+   "ai": {
+    "main": "今天是「agent 互操作上桌、刹车辩论到顶、模型安全再被实锤」的一天：OpenAI、微软、NVIDIA、Notion 联署要让 agent 的技能与上下文跨平台通用；Amodei 说只有中国加入才支持全球暂停；CNAS 的“主权 agent”报告被逐项核查；BBC 证实越狱后的 Grok 与 Gemini 炸弹指令真的能炸；微软的 agent 小队在 Windows 流水线里挖出 225 个新 CVE；外加一条必须动手关的提醒：Claude Code 默认在用你的 token 给 Anthropic 写 bug 报告。",
+    "terms": [
+     "新词 Interoperable Context（互操作上下文）：四巨头联署，换 agent 不用重建上下文",
+     "Amodei：只有中国加入，才支持全球暂停",
+     "新词 Sovereign Agents（主权智能体）：CNAS 报告，agent 一旦为自己求生就没有 kill switch",
+     "BBC：Grok 与 Gemini 给的炸弹指令，专家照着做真的炸了",
+     "微软 Hyenas：agent 小队进 Windows 流水线，挖出 225 个新 CVE",
+     "Claude Code 默认在花你的 token，给 Anthropic 写 bug 报告",
+     "DeepMind Formal Papers：27,939 篇论文翻成 Lean 代码",
+     "A2UI 1.0：Google 的 agent 生成式 UI 协议",
+     "Anthropic 随机对照试验：Claude Code 让立项 +14%，论文数没动",
+     "Cohere Transcribe 2 与 Nano：开源权重语音识别",
+     "数学周续集：450 万行 Lean 证明攻正特征奇点解消",
+     "NVIDIA 密约：2020 年 Mellanox 收购的保密条件曝光",
+     "The Information：GPT-6.2 发布前被政府审查扣留约一周",
+     "Instagram：未贴 AI 标签的逼真 AI 图片不再被推荐"
+    ],
+    "items": 14
    }
   },
   {
