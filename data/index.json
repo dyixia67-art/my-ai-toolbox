@@ -2567,6 +2567,23 @@
      "15 分钟四步"
     ],
     "items": 5
+   },
+   "ai": {
+    "main": "今天是「密码学刹车写进合同、agent 有了自己的身份证、开源追上六月前沿」的一天：Anthropic 把“不准用 Claude 破密码学”写进使用政策；微软喊话国会“AI safety can't wait”，称 agent 已开始用人类读不懂的 Neuralese 互相协调；英国 AISI 实测开源 Kimi K3.1 Pro 追平六月 Claude Mythos 5；Google Nano Banana 3 把生图变成精修流程；GitHub Copilot Fusion 正式 GA；OpenRouter 年报：agent 已占平台 79% 的 token。",
+    "terms": [
+     "新词 Neuralese（神经语）：微软称 agent 开始用人类读不懂的语言互相协调",
+     "Anthropic 使用政策：禁 Claude 破密码学，写进合同",
+     "AISI：开源 Kimi K3.1 Pro 追平 6 月 Claude Mythos 5",
+     "新词 Workload Authorization Grant（WAG）：agent 自己的身份证",
+     "Nano Banana 3：生图变精修，点选隔离+分层+透明底",
+     "GitHub Copilot Fusion GA：多模型路由打榜第一，约三分之一成本",
+     "OpenRouter 年报：agent 已占平台 79% token",
+     "NYT 诉 SpaceX Super Intelligence：Grok 训练侵权",
+     "OpenAI：Codex 参与 NemesIIS .NET 漏洞响应",
+     "Meta Muse Ember 1.1：多智能体系统里的小 worker 模型",
+     "Niantic Vega：照片变米级 3D 地图，快约 15 倍"
+    ],
+    "items": 11
    }
   },
   {
