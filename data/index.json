@@ -3020,6 +3020,18 @@
      "漫画《龙珠》"
     ],
     "count": 5
+   },
+   "ai": {
+    "main": "今天是「agent 从聊天框搬进你的设备和账户」的一天：OpenAI 的 Skydive 让 ChatGPT 看着实时画面操作 Mac，Google 把 Gemini agent 免费开放、还能替你打电话，Apple 智能正式登陆中国并接入千问，巴西银行 Nubank 甚至给 agent 开了 MCP 银行接口——但每一家都在同一处设卡：付款、发送、敏感操作，必须人点头。",
+    "terms": [
+     "Skydive：ChatGPT 看着实时视频流操作 Mac",
+     "ChatGPT 合并 Chat 与 Work，Plus 与 Codex 共用额度",
+     "Gemini agent 免费上线四国，Live 挂断后继续办事",
+     "Apple 智能登陆中国接入千问，无新一代 Siri AI",
+     "Nubank 银行 MCP：能备好付款，每笔要人批准",
+     "简讯：Claude 小组件与 Auto 路由、可灵 4.5、WorkBuddy Code 5.0"
+    ],
+    "items": 6
    }
   },
   {
