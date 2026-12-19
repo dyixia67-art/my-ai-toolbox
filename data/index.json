@@ -3317,6 +3317,18 @@
      "15 分钟四步"
     ],
     "items": 5
+   },
+   "ai": {
+    "main": "AI 造 AI 被两家同时踩刹车、工蜂模型和本地模型一起降价：Anthropic 宣布下一代 Opus 起拒绝帮人做大模型预训练研究，OpenAI 自查发现研究员 43% 的时间说不清 Codex 替自己做了什么决定；Google 放出子 agent 工蜂模型 Gemini Helium、Meta 开源 30B 本地模型 Muse Glimmer 1.5，GPT-Live-1.2 长出眼睛、Skydive 登陆 Windows 并限时向 Plus 开放。",
+    "terms": [
+     "AI 造 AI 刹车：Anthropic 限制预训练研究，OpenAI 自查监督失守",
+     "Gemini Helium：子 agent 工蜂模型，价格不变靠少说话省钱",
+     "GPT-Live-1.2 长出眼睛 + Skydive 登陆 Windows，Plus 限时试",
+     "Muse Glimmer 1.5：30B 本地模型开源，Muse 聊天喂广告",
+     "Perplexity for Engineering：中途换模型，写手+评审双模型",
+     "简讯：Rattle、Etched 内核、Claude Code 死线、Workspace MCP、Anthropic 破 2 万亿"
+    ],
+    "items": 6
    }
   },
   {
