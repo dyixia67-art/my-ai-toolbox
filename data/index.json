@@ -3748,6 +3748,17 @@
      "15 分钟四步"
     ],
     "items": 5
+   },
+   "ai": {
+    "main": "模型变小变便宜、agent变多变难管：腾讯混元Hy4.1 Flash开源权重（220B/激活12B/1M上下文，API输入0.5元/百万token不变，厂商跑分未独立验证），Fermion把26.4B推理模型压到4.80GB无风扇跑过100tok/s（厂商口径）；Anthropic称员工数月不写代码、管10倍大影子公司agent，OpenAI更严限制下恢复EIM-1测试；Things双MCP立新范式：本地全读、云端只写。",
+    "terms": [
+     "Hy4.1 Flash开源：办公与电脑操作成靶心",
+     "Neutrino-2：26.4B压进4.80GB",
+     "影子公司：管10倍大agent舰队",
+     "Things双MCP：本地全读云端只写",
+     "简讯：Neon少越界、上下文压缩改榜、Codex拒写MIDI、黄仁勋下场做模型"
+    ],
+    "items": 5
    }
   },
   {
