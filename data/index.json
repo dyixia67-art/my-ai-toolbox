@@ -4034,6 +4034,17 @@
           "漫画《鬼灭之刃》"
         ],
         "count": 5
+      },
+      "ai": {
+        "main": "主线是信任与账本：Anthropic撤下Claude Desktop隐藏加密模块umber-finch（12-15至27日收集设备标识抓转卖、称删数据）；AWS把Codex循环做成Bedrock托管、MCP网关给agent发具名身份；Kimi K3.2 Flash API开卖（输入¥2/缓存命中¥0.04每百万token，默认max档烧钱坑）；Meta内部agent代码量+220%但上线功能只+36%、取消大裁员。",
+        "terms": [
+          "umber-finch：Claude Desktop隐藏模块被撤",
+          "Bedrock托管Codex循环 + MCP网关具名身份",
+          "Kimi K3.2 Flash API开卖",
+          "代码量+220%功能只+36%",
+          "简讯：MAGI-2权重、Grok 4.8未发布、旧模型1月14日停API"
+        ],
+        "items": 5
       }
     },
     {
