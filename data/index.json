@@ -4049,7 +4049,17 @@
     },
     {
       "date": "2026-12-30",
-      "ai": null,
+      "ai": {
+        "main": "主线是边听边干活、并行试错：MiniCPM-o 5.5与蚂蚁LLaDA3.0-Live同日开源全双工模型（说话时能听、被打断能停、任务派给后台agent）；Antigravity远程会话一键Fork到新沙盒并行试、MCP Apps自带交互界面；FastAPI app.mcp()一行变MCP服务器但默认无登录保护；DeepSeek开源模型23美分攻破渗透基准、13家闭源拒答。",
+        "terms": [
+          "全双工双开源：MiniCPM-o 5.5 + LLaDA3.0-Live",
+          "Fork in New Sandbox + MCP Apps",
+          "app.mcp()：FastAPI变MCP服务器默认裸奔",
+          "23美分攻破：DeepSeek渗透基准第一",
+          "简讯：SeedWorld、SpaceX收购xAI、Mistral迟报50天"
+        ],
+        "items": 5
+      },
       "fund": {
         "csi300": "+0.31%",
         "csi300_note": "12月29日周二收盘3912.01点",
